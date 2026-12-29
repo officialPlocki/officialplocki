@@ -1,35 +1,30 @@
-# 💫 Über mich
+# About me
 
-Hobbylos und nebenbei Selbstständig.
-Beschreibt es ziemlich genau.
+Owner of ATT IT.
+ATT IT projects:
+hy-host.com
+elizon.app
+cloud-eu.com
 
+... and just for fun
+huhnchenmitflai.website
+healthby.energy
+
+
+Also owner of AS209800.
 
 ---
 
-## 🌐 Socials
+## Socials
 
-> **Persönlich & Projekte**  
 [![Website](https://img.shields.io/website?color=blue&down_color=red&down_message=offline&style=for-the-badge&up_color=green&up_message=online&url=https%3A%2F%2Fplocki.co)](https://plocki.co)  
 [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/realPlocki)  
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)](https://youtube.com/c/plockidev)  
 
----
-
-# 🚀 elizon.app
-
-**elizon.app** steht für moderne IT-Dienstleistungen, stabiles Webhosting und kosteneffiziente Serverinfrastruktur.  
-Wir bieten **skalierbare Cloud-Lösungen** und **Enterprise Lösungen**, die auf Performance, Zuverlässigkeit und Stabilität ausgerichtet sind.  
-
-Unser Ziel ist es, Technologie zugänglich zu machen – sicher und transparent.
-> 💬 *elizon.app.*
-
-Wir haben übrigens auch Nameserver.
-
-AS209800
 
 ---
 
-# 💻 Tech Stack
+# Tech Stack
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
@@ -45,15 +40,15 @@ AS209800
 
 ---
 
-# 📊 GitHub-Statistiken
-
+# Stats
+[![](https://github-stats-extended.vercel.app/api?username=officialplocki)](https://github.com/stats-organization/github-stats-extended)
 ![](https://github-readme-stats.vercel.app/api?username=officialPlocki&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=officialPlocki&theme=dracula&hide_border=false)  
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=officialPlocki&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
 
-### ✍️ Zitat
+### Quote of the day
 ![](https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark)
 
 ---
