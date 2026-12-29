@@ -41,7 +41,7 @@ Also owner of AS209800.
 ---
 
 # Stats
-[![](https://github-stats-extended.vercel.app/api?username=officialplocki)](https://github.com/stats-organization/github-stats-extended)
+![](https://github-readme-stats.shion.dev/api?username=officialPlocki&theme=github_dark_dimmed&hide_border=false&include_all_commits=true&count_private=true)
 ![](https://github-readme-stats.vercel.app/api?username=officialPlocki&theme=dracula&hide_border=false&include_all_commits=true&count_private=true)  
 ![](https://github-readme-streak-stats.herokuapp.com/?user=officialPlocki&theme=dracula&hide_border=false)  
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=officialPlocki&theme=dracula&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
